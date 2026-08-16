@@ -1,0 +1,6 @@
+{
+  "name": "Wild Ones PVP",
+  "description": "Tactical 2D physics artillery PVP combat game with Stealth Panther, Armored Grizzly, and Field Commander Fox featuring destructible terrain and ballistic weaponry",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
